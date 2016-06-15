@@ -42,3 +42,17 @@ Module | Hydrates|  Gypsum| Water| Fertilizer| EC
 -------|---------|--------|------|-----------|---
 Algae Farm|2.5|0|0.03|0|3
 Algae Farm|0|2.5|0|0.03|3
+
+## General Module Information
+
+Module|Mass|Unlock (CTT)
+------|----|-----------
+Habitat Mk1| 1.86t| Short Term Habitation
+Habitat Mk2 | 2.8t| Long Term Habitation
+Cupola | 1.75t| Heavy Command Modules
+Command Module | 2.0t| Heavy Command Modules
+Science Lab | 3.55t | Long Term Science Tech
+Central Hub | 7.9t| Long Term Habitation
+Greenhouse (Large) | 3.8t| Long Term Habitation
+Greenhouse (Small) | 0.7t| Recycling
+Algae Farm|0.5t|Automation
