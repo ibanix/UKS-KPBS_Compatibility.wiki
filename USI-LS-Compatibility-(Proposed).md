@@ -1,6 +1,8 @@
 # Proposed Life Support Chart for KBPS and USI-LS
 
-## Habitation
+## Standard Changes
+
+### Habitation
 
 Note: Kerbal-Months are **in addition** to the 1 Kerbal-Month provided by each Crew Capacity.
 
@@ -13,7 +15,7 @@ Science Lab | 2 | 0 |  1.25
 Central Hub | 6 | 37.5 | 0
 Greenhouse (Large) | 2 | 0 |  1.50
 
-## Recyclers / Water Purifier
+### Recyclers / Water Purifier
 
 Module | Recycle % |  Crew Affected| Water/hour ?
 -------|-----------|---------------|---------------
@@ -24,7 +26,7 @@ Central Hub (Water)| 90%   | 8     | 18
 Central Hub| 70%   | 8             |
 Greenhouse (Large)|35%| 6          |
 
-## Converters: Fertilizer + Mulch -> Supplies
+### Converters: Fertilizer + Mulch -> Supplies
 
 Note: All resources are **per-hour**, except EC which is **per-second**.
 
@@ -33,7 +35,7 @@ Module | Mulch |  Fertilizer| Supplies| EC
 Greenhouse (Large)|16.2|2.16|18.36|20
 Greenhouse (Small)|4.05|0.54|4.59|5
 
-## Algae Farm Fertilizer Converter
+### Algae Farm Fertilizer Converter 
 
 Note: Units are in **per-hour**, except EC which is **per-second**.
 
@@ -41,9 +43,13 @@ Module | Ore     |Mulch  |Fertilizer| EC
 -------|---------|-------|----------|---
 Algae Farm|7.2|2.7|2.88|2.5
 
-## Algae Farm Extractor 
+
+## USI Compatibility Package 
+
+### Algae Farm Extractor 
 
 Note: Units are **per-second**.
+**Also includes a Hydrates and Gypsum drill**
 
 Module | Hydrates|  Gypsum| Minerals| Water| Fertilizer| EC
 -------|---------|--------|---------|------|-----------|---
@@ -51,7 +57,7 @@ Algae Farm|2.5|0|0|0.03|0|3
 Algae Farm|0|2.5|0|0|0.03|3
 
 
-## General Module Information
+# General Module Information
 
 Module|Mass|Unlock (CTT)
 ------|----|-----------
