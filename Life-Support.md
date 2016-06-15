@@ -15,6 +15,13 @@ Central Hub | 6 | 37.5 | 10 | 0
 Greenhouse (Large) | 2 | 0 | 10 | 2.00
 
 
+## Recyclers
 
-
+Module | Recycle % |  Crew Affected| Water/hour ?
+-------|-----------|---------------|---------------
+Habitat Mk1|  34%  | 5
+Habitat Mk2| 90%   | 5             | 18
+Science Lab| 70%   | 5
+Central Hub| 90%   | 8             | 28.8
+Greenhouse (Large)|35%| 5
 
