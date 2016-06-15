@@ -9,11 +9,11 @@ Module | Crew Capacity | Kerbal-Months | Crew Affected | Hab Multiplier
 -------|---------------|---------------|---------------|----------------
 Habitat Mk1|         3 |           8.5 |            10 | 0
 Habitat Mk2 | 4 | 13 | 10 | 0
-Cupola | 1 | 0 | 10 | 1.75
+Cupola | 1 | 0 | 10 | 2.00
 Command Module | 2 | 0 | 0 | 0
-Science Lab | 2 | 0 | 10 | 1.75
+Science Lab | 2 | 0 | 10 | 1.25
 Central Hub | 6 | 37.5 | 10 | 0
-Greenhouse (Large) | 2 | 0 | 10 | 2.00
+Greenhouse (Large) | 2 | 0 | 10 | 1.50
 
 
 ## Recyclers
