@@ -8,7 +8,7 @@ Note: Kerbal-Months are **in addition** to the 1 Kerbal-Month provided by each C
 Module | Crew Capacity | Kerbal-Months | Hab Multiplier
 -------|---------------|---------------|----------------
 Habitat Mk1|         3 |           8.5 |  0
-Habitat Mk2 | 4 | 13 |  0
+Habitat Mk2 | 4 | 14 |  0
 Cupola | 1 | 0 | 2.00
 Science Lab | 2 | 0 |  1.25
 Central Hub | 6 | 37.5 | 0
