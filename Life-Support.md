@@ -25,3 +25,20 @@ Science Lab| 70%   | 5
 Central Hub| 90%   | 8             | 28.8
 Greenhouse (Large)|35%| 5
 
+## Converters: Fertilizer + Mulch -> Supplies
+
+Note: All resources are **per-hour**, except EC which is **per-second**.
+
+Module | Mulch |  Fertilizer| Supplies| EC
+-------|-------|------------|---------|---
+Greenhouse (Large)|16.2|2.16|18.36|20
+Greenhouse (Small)|4.05|0.54|4.59|5
+
+## Converters: Hydrates/Gypsum -> Fertilizer/Water
+
+Note: Units are **per-second**.
+
+Module | Hydrates|  Gypsum| Water| Fertilizer| EC
+-------|---------|--------|------|-----------|---
+Algae Farm|2.5|0|0.03|0|3
+Algae Farm|0|2.5|0|0.03|3
