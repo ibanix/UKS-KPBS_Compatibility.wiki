@@ -24,7 +24,7 @@ Habitat Mk2| 50%   | 6             |
 Science Lab| 70%   | 5             | 28.8
 Central Hub (Water)| 90%   | 10    | 18
 Central Hub| 70%   | 10            |
-Greenhouse (Large)|35%| 6          |
+Greenhouse (Large)|35%| 8          |
 
 ### Converters: Fertilizer + Mulch -> Supplies
 
