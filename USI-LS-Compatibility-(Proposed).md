@@ -19,11 +19,11 @@ Greenhouse (Large) | 2 | 0 |  1.50
 
 Module | Recycle % |  Crew Affected| Water/hour ?
 -------|-----------|---------------|---------------
-Habitat Mk1| 30%   | 3             |             
-Habitat Mk2| 50%   | 4             |
+Habitat Mk1| 35%   | 5             |             
+Habitat Mk2| 50%   | 6             |
 Science Lab| 70%   | 5             | 28.8
-Central Hub (Water)| 90%   | 8     | 18
-Central Hub| 70%   | 8             |
+Central Hub (Water)| 90%   | 10    | 18
+Central Hub| 70%   | 10            |
 Greenhouse (Large)|35%| 6          |
 
 ### Converters: Fertilizer + Mulch -> Supplies
