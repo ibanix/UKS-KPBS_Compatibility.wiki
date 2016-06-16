@@ -13,7 +13,7 @@ Habitat Mk2 | 4 | 14 |  0
 Cupola | 1 | 0 | 2.00
 Science Lab | 2 | 0 |  1.25
 Central Hub | 6 | 37.5 | 0
-Greenhouse (Large) | 2 | 0 |  1.50
+Greenhouse (Large) | 2 | 0 |  1.30
 
 ### Recyclers / Water Purifier
 
